@@ -1,0 +1,11 @@
+{
+  "name": "Infinity AI Translator Pro",
+  "description": "The world's most advanced AI translation platform supporting 250+ languages, multi-engine fallback, document & code translation, voice & OCR, subscription management, offline models, and smart writing assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
